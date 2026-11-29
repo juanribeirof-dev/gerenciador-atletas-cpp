@@ -16,7 +16,7 @@ O projeto foi construído sem o uso de bibliotecas de coleções prontas (como `
 ---
 
 ## Demonstração
-![Terminal do Sistema em Execução](<img width="1918" height="1028" alt="Projeto Rodando" src="https://github.com/user-attachments/assets/5a5fb794-112d-425b-a310-404854a845a4" />)
+![Terminal do Sistema em Execução](Projeto%20Rodando.png)
 
 ---
 
