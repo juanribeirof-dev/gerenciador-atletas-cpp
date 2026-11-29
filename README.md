@@ -36,4 +36,4 @@ O projeto foi construído sem o uso de bibliotecas de coleções prontas (como `
 ### Passo a passo
 1. Clone este repositório ou baixe os arquivos em ZIP:
    ```bash
-   git clone [https://github.com/juanfreitas-dev-/gerenciador-atletas-cpp.git](https://github.com/juanfreitas-dev-/gerenciador-atletas-cpp.git)
+   git clone [https://github.com/juanribeirof-dev-/gerenciador-atletas-cpp.git](https://github.com/juanribeirof-dev-/gerenciador-atletas-cpp.git)
